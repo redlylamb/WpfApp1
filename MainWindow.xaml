@@ -1,0 +1,33 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Абстрактная фабрика" Height="600" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Панель с кнопками -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+
+            <Button Name="btnRedCircle" Content="Красный круг" Width="100" Height="30" Margin="5" Click="BtnRedCircle_Click"/>
+
+            <Button Name="btnBlueRectangle" Content="Синий квадрат" Width="100" Height="30" Margin="5" Click="BtnBlueRectangle_Click"/>
+
+            <Button Name="btnGreenTriangle" Content="Зеленый треугольник" Width="120" Height="30" Margin="5" Click="BtnGreenTriangle_Click"/>
+
+            <Button Name="btnClear" Content="Очистить"  Width="80" Height="30" Margin="5" Click="BtnClear_Click"/>
+        </StackPanel>
+
+        <!-- Canvas для рисования фигур -->
+        <Border Grid.Row="1"   BorderBrush="Gray"  BorderThickness="2" Margin="10" Background="LightGray">
+
+            <Canvas Name="DrawingCanvas" Background="White" ClipToBounds="True"/>
+        </Border>
+    </Grid>
+</Window>
