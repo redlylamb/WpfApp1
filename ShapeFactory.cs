@@ -9,7 +9,7 @@ namespace WpfApp1
 {
     public abstract class ShapeFactory
     {
-        // Три метода для создания разных фигур
+        //три метода для создания разных фигур
         public abstract Shape CreateCircle();
         public abstract Shape CreateRectangle();
         public abstract Shape CreateTriangle();
